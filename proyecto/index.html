@@ -1,0 +1,160 @@
+<!DOCTYPE html><html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SSD Performans</title>
+  <link rel="stylesheet" href="ssdper.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>  
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+    // 1. Coordenadas (Latitud, Longitud)
+    const coords = [24.132084, -110.316306]; // Ejemplo: Madrid, España
+
+    // 2. Inicializar el mapa
+    const map = L.map('interactive-map').setView(coords, 15);
+
+    // 3. Añadir capa de diseño (OpenStreetMap)
+    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+        attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+    }).addTo(map);
+
+    // 4. Añadir un marcador
+    const marker = L.marker(coords).addTo(map);
+
+    // 5. Añadir un globo de información (Popup)
+    marker.bindPopup("<b>¡Estamos aquí!</b><br>Calle Principal #123.").openPopup();
+});
+</script>
+
+</head>
+
+<body class="body">
+
+    <header class="titulo">
+        
+        <img src="./logossdf.jpeg" alt="">
+
+  <nav>
+    <a class="ho" href="#">Inicio</a>
+    <a class="ho" href="#servicios">Servicios</a>
+    <a class="ho" href="#sobre">Sobre Nosotros</a>
+    <a class="ho" href="#contacto">Contacto</a>
+    <a class="ho" href="#mapainteractivo">Mapa Interactivo</a>
+  </nav>
+</header>
+<div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="3" aria-label="Slide 4"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="./hel.jpg" class="imagen123" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="./corve.jpg" class="imagen123" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="./shel.jpg" class="imagen123" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="./diagnostico.avif" class="imagen123" alt="...">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+<section class="a">
+  <h2>Expertos en Mecánica Automotríz</h2>
+  <p class="ap">Diagnóstico avanzado, reconstrucción de motores y mantenimiento profesional con precisión y honestidad.</p>
+  <a href="#contacto" class="a1">Agendar cita</a>
+</section>
+
+    <section class="section" id="servicios">
+  <h2>Servicios</h2>
+  <div class="services">
+
+<div class="b">
+    <img class="bimg" src="./mantenimiento.avif" alt="">
+  <h3 class="bh3">Mantenimiento</h3>
+  <p>Mantenimiento DATA Cambio de filtro de aceite cambio de filtro de aire cambio de aceite bujias y bobinas.</p>
+</div>
+    
+<div class="b">
+    <img class="bimg" src="./frenos.avif" alt="">
+  <h3 class="bh3">Frenos</h3>
+  <p>Revisión, cambio y ajuste de sistema de frenado. Consiste en revisar los niveles de liquido de frenos cambios de discos balatas ajustes.</p>
+</div>
+
+<div class="b">
+    <img class="bimg" src="./suspencion.avif" alt="">
+  <h3 class="bh3">Suspensión</h3>
+  <p>Diagnóstico y reparación completa de suspensión. Especializados en solucion de ruidos en suspencion cambio de amortiguadores bujes brazos y suspencion y linkit.</p>
+</div>
+
+<div class="b">
+    <img class="bimg" src="./motor.jpg" alt="">
+  <h3 class="bh3">Motor</h3>
+  <p>Reconstrucción y reparación avanzada de motores. Especializadosen reconstruccion de motores sacnadole mas potencio o reparando a su origen, Especializadosen desvieladas.</p>
+</div>
+
+<div class="b">
+    <img class="bimg" src="./diagnostico.avif" alt="">
+  <h3 class="bh3">Diagnóstico</h3>
+  <p>Escaneo computarizado para detectar fallas. Encontramos fallas electricas y mecanicas por medio de computadora.</p>
+</div>
+
+<div class="b">
+    <img class="bimg" src="./performance.avif" alt="">
+  <h3 class="bh3">Performance</h3>
+  <p>Optimización del rendimiento del vehículo. Especializadosen sacar el maximo rendimiento de tu motor</p>
+</div>
+
+  </div>
+</section>
+
+<section class="section" id="sobre">
+  <h2>Sobre Nosotros</h2>
+  <p>SSD Performans es un taller especializado en mecánica avanzada que ofrece soluciones integrales para autos particulares y flotillas empresariales. Trabajamos bajo un estándar de excelencia técnica, utilizando herramientas de diagnóstico de última generación y procesos precisos que garantizan resultados confiables en cada servicio.
+
+    Nos distinguimos por nuestra atención al detalle y un enfoque honesto: brindamos diagnósticos claros, recomendaciones reales y soluciones eficientes para optimizar el rendimiento y la seguridad de cada vehículo, sin servicios innecesarios.
+    
+    En SSD Performans, priorizamos la atención al cliente con un trato profesional y personalizado, adaptándonos a cada necesidad para mantener los vehículos en óptimas condiciones y maximizar su desempeño.
+    </p>
+</section>
+<section id="mapainteractivo" class="map-section">
+  <h2 class="about-texto">Mapa Interactivo</h2>
+  <div class="container">
+      <h2>Nuestra Ubicación</h2>
+      <p>Visítanos en nuestras oficinas centrales.</p>
+      <div id="interactive-map"></div>
+  </div>
+</section>
+
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+
+<section class="section" id="contacto">
+  <h2>Contacto</h2>
+  <p>📍 Ubicación: Calle cualquiera, 123, cualquier lugar</p>
+  <p>📞 Teléfono: 612-123-4567</p>
+  <p>📧 Email: contacto@ssdperformans.com</p>
+</section>
+
+<footer>
+  <p>© 2026 SSD Performans - Todos los derechos reservados</p>
+</footer>
+
+</body>
+</html>
