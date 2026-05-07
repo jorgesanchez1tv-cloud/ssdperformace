@@ -1,0 +1,117 @@
+   body{
+  background:#0f172a;
+  color:white;
+}
+.body{
+  background-color: #0f172a;
+  color: white;
+}
+.titulo{
+  background:#020617;
+  padding:20px;
+  text-align:center;
+}
+.tituloh1{
+  color:#ffffff;
+  font-size: 100px;
+}
+nav{
+  margin-top:10px;
+}
+
+nav a{
+  color:white;
+  margin:0 15px;
+  text-decoration:none;
+  font-weight:bold;
+}
+nav a:hover{
+    color: yellow;
+    font-size: 25px;
+}
+.a{
+  font-size:2rem;
+  margin-bottom:15px;
+  padding:60px 20px;
+  text-align:center;
+
+
+}
+.a1{
+  display:inline-block;
+  margin-top:20px;
+  padding:10px 20px;
+  background:#22c55e;
+  color:black;
+  text-decoration:none;
+  border-radius:10px;
+  font-weight:bold;
+}
+.ap{
+  max-width:600px;
+  margin:auto;
+  color:#cbd5f5;
+}
+.section{
+  padding:50px 20px;
+  text-align:center;
+}
+
+.services{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:20px;
+  margin-top:30px;
+}
+.b{
+  background:#1e293b;
+  padding:20px;
+  border-radius:15px;
+}
+.bh3{
+  color:#22c55e;
+  margin-bottom:10px;
+}
+.bimg{ 
+    width:100%;
+    height:180px;
+    object-fit:cover;
+    border-radius:10px;
+    margin-bottom:15px;}
+footer{
+  background:#020617;
+  text-align:center;
+  padding:20px;
+  margin-top:30px;
+  color:#94a3b8;
+}
+.ho{
+  font-size: 30px;
+}
+.imagen123{
+  width: 1500px;
+  height: 700px;
+}
+/*mapa interactivo*/
+.map-section {
+  padding: 60px 20px;
+  background-color: #0f172a;
+  text-align: center;
+}
+
+.map-section h2 {
+  margin-bottom: 10px;
+  font-family: sans-serif;
+  color: white;
+}
+
+#interactive-map {
+  height: 450px; /* Altura obligatoria */
+  width: 100%;
+  max-width: 1000px;
+  margin: 30px auto 0;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  z-index: 1; /* Evita problemas con menús flotantes */
+}
+
