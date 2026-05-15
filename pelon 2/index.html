@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="">
+    <meta name="author" content="Mark Otto, Jacob Thornton, and Bootstrap contributors">
+    <meta name="generator" content="Hugo 0.84.0">
+    <title>Carousel Template · Bootstrap v5.0</title>
+
+    <link rel="canonical" href="https://getbootstrap.com/docs/5.0/examples/carousel/">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Crimson+Pro:wght@300;400;500&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap core CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+
+    <style>
+      .bd-placeholder-img {
+        font-size: 1.125rem;
+        text-anchor: middle;
+        -webkit-user-select: none;
+        -moz-user-select: none;
+        user-select: none;
+      }
+      @media (min-width: 768px) {
+        .bd-placeholder-img-lg {
+          font-size: 3.5rem;
+        }
+      }
+    </style>
+
+    <!-- Custom styles for this template -->
+    <link href="carousel.css" rel="stylesheet">
+  </head>
+  <body>
+
+    <!-- Decorative grain overlay -->
+    <div class="grain-overlay"></div>
+
+    <!-- Decorative floating leaves -->
+    <div class="leaf leaf-1">✦</div>
+    <div class="leaf leaf-2">❧</div>
+    <div class="leaf leaf-3">✦</div>
+
+<header>
+  <nav class="navbar navbar-expand-md navbar-dark fixed-top">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">
+        <span class="brand-icon">⊕</span>
+        jardin botanico
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarCollapse">
+        <ul class="navbar-nav me-auto mb-2 mb-md-0">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#">inicio</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#gh">galeria</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#video" tabindex="-1" aria-disabled="true">video</a>
+          </li>
+        </ul>
+        <form class="d-flex">
+          <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+          <button class="btn btn-outline-success" type="submit">Search</button>
+        </form>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<main>
+
+  <div id="myCarousel" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+      <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+      <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+    </div>
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img class="bd-placeholder-img" width="100%" height="100%" src="./WhatsApp Image 2025-05-19 at 6.12.51 PM.jpeg" alt="">
+        <div class="container">
+          <div class="carousel-caption text-start">
+            <div class="caption-tag">Flora del desierto</div>
+            <h1>MEZQUITE</h1>
+            <p>El mezquite (Prosopis spp.) es un árbol nativo de zonas áridas y semiáridas de América, reconocido por su gran resistencia y valor ecológico. Es versátil: su madera se usa para muebles y carbón de alta calidad, sus vainas son un súper alimento nutritivo (harina), produce miel, y su resina tiene usos industriales. </p>
+            <p><a class="btn btn-lg btn-primary" href="https://es.wikipedia.org/wiki/Mezquite">MEZQUITE</a></p>
+          </div>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img class="bd-placeholder-img" width="100%" height="100%" src="./dbdc2484-4c58-4e31-b50d-7b0e326104d7.jpg" alt="">
+        <div class="container">
+          <div class="carousel-caption">
+            <div class="caption-tag">Árbol milenario</div>
+            <h1>OLIVO</h1>
+            <p>El olivo (Olea europaea) es un árbol perennifolio milenario, símbolo del Mediterráneo, cultivado principalmente por sus frutos (aceitunas) y el aceite de oliva. Sirve fundamentalmente para producir aceite, alimento rico en grasas saludables, y sus hojas se usan en fitoterapia por sus propiedades hipotensoras, antioxidantes y antimicrobianas.</p>
+            <p><a class="btn btn-lg btn-primary" href="https://es.wikipedia.org/wiki/Olea_europaea">OLIVO</a></p>
+          </div>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img class="bd-placeholder-img" width="100%" height="100%" src="./64dfc147-aa88-4e02-a486-56f45a81b579.jpg" alt="">
+        <div class="container">
+          <div class="carousel-caption text-end">
+            <div class="caption-tag">Cactácea tropical</div>
+            <h1>PITAHAYA</h1>
+            <p>La planta de la pitahaya es un cactus suculento, rústico, epífito, trepador, con frutos de sabor agradable, el cual crece bajo el calor de las zonas tropicales de los estados de Guerrero, Puebla, Quintana Roo, Tabasco y Yucatán..</p>
+            <p><a class="btn btn-lg btn-primary" href="https://es.wikipedia.org/wiki/Pitahaya">PITAHAYA</a></p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#myCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#myCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+
+  <div class="container marketing">
+
+    <div class="section-label">— Especies destacadas —</div>
+
+    <div class="row">
+      <div class="col-lg-4">
+        <div class="plant-card">
+          <div class="plant-img-wrap">
+            <img class="bd-placeholder-img rounded-circle" width="140" height="140" src="./aabf4e26-a12c-472e-bf76-3e1ccd9dc1ab.jpg" alt="">
+          </div>
+          <h2>NOPAL</h2>
+          <p>El nopal es una cactácea arbustiva del género Opuntia. Originario de México, es un ícono cultural (presente en el Escudo Nacional) y un pilar de la alimentación. Su penca tierna se consume como verdura, mientras que sus frutos dulces se conocen como tunas y xoconostles.</p>
+          <p><a class="btn btn-secondary" href="https://es.wikipedia.org/wiki/Opuntia_ficus-indica"> NOPAL &raquo;</a></p>
+        </div>
+      </div>
+      <div class="col-lg-4">
+        <div class="plant-card">
+          <div class="plant-img-wrap">
+            <img class="bd-placeholder-img rounded-circle" width="140" height="140" src="./217a3433-11b9-423f-9074-757a61aa53f0.jpg" alt="">
+          </div>
+          <h2>CARDON</h2>
+          <p>El cardón se refiere principalmente a cactáceas columnares gigantes de desierto (como Pachycereus pringlei en México), o a la euforbiácea Euphorbia canariensis en Canarias. Se usa como planta ornamental, en medicina popular (purga o alivio de muelas) y su fruto (pasacana) es comestible. Los sinónimos incluyen cactus columnar, euforbio, y en ocasiones cardencha o chagual.</p>
+          <p><a class="btn btn-secondary" href="https://www.google.com/search?q=cardon">CARDON &raquo;</a></p>
+        </div>
+      </div>
+      <div class="col-lg-4">
+        <div class="plant-card">
+          <div class="plant-img-wrap">
+            <img class="bd-placeholder-img rounded-circle" width="140" height="140" src="./klklklk.jpg" alt="">
+          </div>
+          <h2>TOROTE</h2>
+          <p>Bursera microphylla es una especie de árbol perteneciente a la familia de las burseráceas. Es originaria del norte de México (Baja California, Baja California Sur, Sinaloa, Sonora y Zacatecas)[1] y el Suroeste de Estados Unidos (sur de California y Arizona), en biomas desérticos. Se le atribuyen numerosas propiedades medicinales.[2][3</p>
+          <p><a class="btn btn-secondary" href="https://es.wikipedia.org/wiki/Bursera_microphylla">TOROTE &raquo;</a></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- START THE FEATURETTES -->
+    <section id="gh">
+      <hr class="featurette-divider">
+
+      <div class="row featurette">
+        <div class="col-md-7">
+          <span class="featurette-num">01</span>
+          <h2 class="featurette-heading">PITAHAYA DULCE<span class="text-muted"></span></h2>
+          <p class="lead">Pitayo dulce (Stenocereus thurberi) es una especie de planta fanerógama de la familia Cactaceae. Es endémica de Norteamérica. Crece de 1 a 8 m en varias ramas columnares en forma de árbol y con flores de color rosado. Los frutos son comestibles de color rojo. Se distribuye desde Arizona a la península de Baja California y Noreste de México. </p>
+        </div>
+        <div class="col-md-5">
+          <div class="featurette-img-frame">
+            <img class="bd-placeholder-img bd-placeholder-img-lg featurette-image img-fluid mx-auto" width="500" height="500" src="./kdkdkdkdkdkdk.jpg" alt="">
+          </div>
+        </div>
+      </div>
+
+      <hr class="featurette-divider">
+
+      <div class="row featurette">
+        <div class="col-md-7 order-md-2">
+          <span class="featurette-num">02</span>
+          <h2 class="featurette-heading">PALO VERDE <span class="text-muted"></span></h2>
+          <p class="lead">El espinillo,[1] cina-cina, palo verde, sauce venezolano o retama —entre otros nombres vulgares— (Parkinsonia aculeata) es un árbol de la subfamilia Caesalpinioideae de las leguminosas. Es nativo del sudoeste de Estados Unidos (oeste de Tejas y sur de Arizona), México y Sudamérica (Argentina, Uruguay, Paraguay, Bolivia, Perú, Venezuela y Ecuador [tanto la parte continental como en el archipiélago de Galápagos]). Se la cultiva ampliamente como ornamental en zonas templadas y subtropicales, pese a su elevado potencial invasor.</p>
+        </div>
+        <div class="col-md-5 order-md-1">
+          <div class="featurette-img-frame">
+            <img class="bd-placeholder-img bd-placeholder-img-lg featurette-image img-fluid mx-auto" width="500" height="500" src="./palo verde.jpg" alt="">
+          </div>
+        </div>
+      </div>
+
+      <hr class="featurette-divider">
+
+      <div class="row featurette">
+        <div class="col-md-7">
+          <span class="featurette-num">03</span>
+          <h2 class="featurette-heading"> huingán ( Schinus polygamus ):<span class="text-muted"></span></h2>
+          <p class="lead"> El huingán ( Schinus polygama o S. polygamus )es un arbusto o pequeño árbol nativo de América del Sur, presente en países como Chile, Argentina, Bolivia, Brasil, Paraguay, Perú y Uruguay. Es una especie sumamente resistente, ideal para climas áridos y jardines de bajo mantenimiento.</p>
+        </div>
+        <div class="col-md-5">
+          <div class="featurette-img-frame">
+            <img class="bd-placeholder-img bd-placeholder-img-lg featurette-image img-fluid mx-auto" width="500" height="500" src="./hut.jpg" alt="">
+          </div>
+        </div>
+      </div>
+
+      <hr class="featurette-divider">
+    </section>
+
+  </div>
+
+  <section id="video">
+    <div class="video-section">
+      <div class="video-label">— Video —</div>
+      <video autoplay loop controls style="width: 20%;" height="10%">
+        <source src="Reel Instagram Decoración del Hogar  Orgánico Verde y Amarillo.mp4">
+      </video>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="container">
+    <p class="float-end"><a href="https://getbootstrap.com/docs/5.0/examples/">Back to top</a></p>
+    <p>&copy; 2023–2026 Company, Inc. &middot; <a href="#">Privacy</a> &middot; <a href="#">Terms</a></p>
+  </footer>
+
+</main>
+
+  </body>
+</html>
